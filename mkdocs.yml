@@ -1,6 +1,6 @@
 site_name: Documentación Lappiz
 site_description: Guías de uso e implementación de la plataforma Lappiz
-site_url: https://finticlappiz.github.io/docs/
+site_url: https://docs.lappiz.io/
 extra_css:
   - stylesheets/extra.css
 theme:
