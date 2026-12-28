@@ -1,0 +1,3710 @@
+
+<!doctype html>
+<html lang="es" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Métodos predefinidos.">
+      
+      
+      
+        <link rel="canonical" href="https://finticlappiz.github.io/docs/implementacion/designer/entidades/eventos-1/eventos/">
+      
+      
+        <link rel="prev" href="../">
+      
+      
+        <link rel="next" href="../ejecucion-de-eventos/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../../../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
+    
+    
+      
+        <title>Métodos Lappiz - Documentación Lappiz</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../../../../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../../../../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Nunito+Sans:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Nunito Sans";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../../../../../stylesheets/extra.css">
+    
+    <script>__md_scope=new URL("../../../../..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="red" data-md-color-accent="red">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#metodos-lappiz" class="md-skip">
+          Saltar a contenido
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+<header class="md-header" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Cabecera">
+    <a href="../../../../.." title="Documentación Lappiz" class="md-header__button md-logo" aria-label="Documentación Lappiz" data-md-component="logo">
+      
+  <img src="https://lappiz.io/assets/img/lappiz-completo-blanco.png" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Documentación Lappiz
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Métodos Lappiz
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="red" data-md-color-accent="red"  aria-label="Cambiar a modo oscuro"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Cambiar a modo oscuro" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="red" data-md-color-accent="red"  aria-label="Cambiar a modo claro"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Cambiar a modo claro" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Búsqueda" placeholder="Búsqueda" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Buscar">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Limpiar" aria-label="Limpiar" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Inicializando búsqueda
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+            
+<nav class="md-tabs" aria-label="Pestañas" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../../../.." class="md-tabs__link">
+        
+  
+  
+    
+  
+  Inicio
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../../../../master/como-entender-la-documentacion/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  Conoce la documentación
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../../../plataforma/tecnologia-lappiz/" class="md-tabs__link">
+          
+  
+  
+  Plataforma
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+    
+  
+  
+    
+    
+      
+  
+  
+  
+    
+  
+  
+    
+    
+      <li class="md-tabs__item md-tabs__item--active">
+        <a href="../../../../runtime/" class="md-tabs__link">
+          
+  
+  
+  Implementación
+
+        </a>
+      </li>
+    
+  
+
+    
+  
+
+      
+    </ul>
+  </div>
+</nav>
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="Navegación" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../../../../.." title="Documentación Lappiz" class="md-nav__button md-logo" aria-label="Documentación Lappiz" data-md-component="logo">
+      
+  <img src="https://lappiz.io/assets/img/lappiz-completo-blanco.png" alt="logo">
+
+    </a>
+    Documentación Lappiz
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Inicio
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../master/como-entender-la-documentacion/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Conoce la documentación
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Plataforma
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Plataforma
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../plataforma/tecnologia-lappiz/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Tecnología Lappiz
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Implementación
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Implementación
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_1" >
+        
+          
+          <label class="md-nav__link" for="__nav_4_1" id="__nav_4_1_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Runtime
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_1_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4_1">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Runtime
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../runtime/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Introducción
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../runtime/variables-de-sesion/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Variables de sesión
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_2" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_4_2" id="__nav_4_2_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Designer
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_2_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_4_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Designer
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Introducción
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../empresas/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Empresas
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../aplicacion/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Aplicaciones
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../modulos/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Módulos
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_2_5" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_4_2_5" id="__nav_4_2_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Entidades
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_4_2_5_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_4_2_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Entidades
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Introducción
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_2_5_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_4_2_5_2" id="__nav_4_2_5_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Campos
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="4" aria-labelledby="__nav_4_2_5_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4_2_5_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Campos
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../campos/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Introducción
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../campos/area-de-texto/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Área de texto
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../campos/area-de-texto-enriquecido/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Área de texto enriquecido
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../campos/auto-numerico/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Auto numérico
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../campos/campo-html/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Campo HTML
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../campos/carga-de-archivos/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Carga de archivos
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../campos/carrusel/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Carrusel
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../campos/check/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Check
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../campos/clave-primaria/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Clave primaria
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../campos/codigo-de-barras/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Código de barras
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../campos/codigo-qr/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Código QR
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../campos/cronometro/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cronómetro
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../campos/decimal/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Decimal
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../campos/editor/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Editor
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../campos/email/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Email
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../campos/fecha/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Fecha
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../campos/fecha-y-hora/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Fecha y hora
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../campos/formula/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Fórmula
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../campos/foto/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Foto
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../campos/geolocalizacion/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Geolocalización
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../campos/grid-de-detalles/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Grid de detalles
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../campos/informativo/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Informativo
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../campos/lista/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lista
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../campos/lista-de-chequeo/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lista de chequeo
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../campos/lista-de-radio/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lista de radio
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../campos/lista-seleccion-multiple/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lista selección múltiple
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../campos/moneda/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Moneda
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../campos/numerico/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Numérico
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../campos/password/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Password
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../campos/porcentaje/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Porcentaje
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../campos/relacion/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Relación
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../campos/telefono/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Teléfono
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../campos/texto-url/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Texto URL
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_2_5_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_4_2_5_3" id="__nav_4_2_5_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Vistas
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="4" aria-labelledby="__nav_4_2_5_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4_2_5_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Vistas
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../vistas/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Introducción
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../vistas/vistas-tipo-lista/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Vistas tipo lista
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../vistas/vistas-tipo-formulario/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Vistas tipo formulario
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_2_5_4" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_4_2_5_4" id="__nav_4_2_5_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Eventos
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="4" aria-labelledby="__nav_4_2_5_4_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_4_2_5_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Eventos
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Introducción
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Métodos Lappiz
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Métodos Lappiz
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Tabla de contenidos">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Tabla de contenidos
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#getuser" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        getUser
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#getentityid" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        getEntityId
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#getappviewid" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        getAppViewId
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#getrowid" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        getRowId
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#getnewid" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        getNewId
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#getcurrentitem" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        getCurrentItem
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#getcampobyid" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        getCampoById
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#setfieldvalue" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        setFieldValue
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#getfieldvalue" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        getFieldValue
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#disablefield" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        disableField
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#requirefield" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        requireField
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#visibilityfield" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        visibilityField
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#visibilitysection" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        visibilitySection
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#visibilityloader" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        visibilityLoader
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#disableaction" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        disableAction
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#isdisablefield" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        isDisableField
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#golocation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        goLocation
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#sendemail" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        sendEmail
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#execquery" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        execQuery
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#execsp" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        execSP
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#opencustommodal" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        openCustomModal
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#closemodal" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        closeModal
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#sendsms" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        sendSMS
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#sendpush" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        sendPush
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#isreadyform" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        isReadyForm
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#execlf" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        execLF
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#cancelar-transacciones-en-eventos" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Cancelar transacciones en eventos.
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ejecucion-de-eventos/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Ejecución de eventos
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../acciones/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Acciones
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../filtros/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Filtros
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reglas-ui/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Reglas UI
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../indices/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Índices
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../menu/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Menú
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../timeline/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Timeline
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Tabla de contenidos">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Tabla de contenidos
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#getuser" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        getUser
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#getentityid" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        getEntityId
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#getappviewid" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        getAppViewId
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#getrowid" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        getRowId
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#getnewid" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        getNewId
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#getcurrentitem" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        getCurrentItem
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#getcampobyid" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        getCampoById
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#setfieldvalue" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        setFieldValue
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#getfieldvalue" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        getFieldValue
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#disablefield" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        disableField
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#requirefield" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        requireField
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#visibilityfield" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        visibilityField
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#visibilitysection" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        visibilitySection
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#visibilityloader" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        visibilityLoader
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#disableaction" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        disableAction
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#isdisablefield" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        isDisableField
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#golocation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        goLocation
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#sendemail" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        sendEmail
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#execquery" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        execQuery
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#execsp" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        execSP
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#opencustommodal" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        openCustomModal
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#closemodal" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        closeModal
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#sendsms" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        sendSMS
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#sendpush" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        sendPush
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#isreadyform" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        isReadyForm
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#execlf" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        execLF
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#cancelar-transacciones-en-eventos" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Cancelar transacciones en eventos.
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="metodos-lappiz">Métodos Lappiz</h1>
+<div class="video-container">
+  <iframe src="https://www.youtube-nocookie.com/embed/4Ky9f9LF2mU" title="Video de YouTube" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+</div>
+
+<p>Los métodos de Lappiz se crean en los espacio de <a href="https://docs-lappiz.gitbook.io/lappiz/implementacion/designer/entidades/eventos-1/ejecucion-de-eventos">eventos</a> o en la configuración de <a href="https://docs-lappiz.gitbook.io/lappiz/implementacion/designer/entidades/vistas/vistas-tipo-formulario#control-personalizado">controles personalizados.</a></p>
+<h4 id="getuser">getUser</h4>
+<p>{% tabs %}
+{% tab title="JavaScript" %}</p>
+<pre><code class="language-javascript">/*
+*Esta función reemplaza el bloque de código
+*JSON.parse(sessionStorage.LappizUser);
+*/
+var userInfo = getUser();
+console.log(userInfo);
+</code></pre>
+<p>{% endtab %}</p>
+<p>{% tab title="JSON result" %}</p>
+<pre><code class="language-javascript">{
+    &quot;Id&quot;: &quot;F9F3A1DE-DFC3-460F-B2C5-6D3C40668A4A&quot;,
+    &quot;Activo&quot;: true,
+    &quot;Phone&quot;: null,
+    &quot;FechaNacimiento&quot;: &quot;2020-07-23T17:00:00.000Z&quot;,
+    &quot;Contrasena&quot;: &quot;&quot;,
+    &quot;Address&quot;: null,
+    &quot;UserLdap&quot;: null,
+    &quot;FechaRegistro&quot;: &quot;2020-06-12T14:27:17.000Z&quot;,
+    &quot;DeviceId&quot;: null,
+    &quot;FullName&quot;: &quot;admin@lappizAdmin.com&quot;,
+    &quot;Photo&quot;: null,
+    &quot;CensoFk&quot;: null,
+    &quot;Direccion&quot;: null,
+    &quot;Identification&quot;: &quot;123456&quot;,
+    &quot;Email&quot;: &quot;admin@lappizAdmin.com&quot;
+}
+</code></pre>
+<p>{% endtab %}</p>
+<p>{% tab title="Descripción" %}
+<code>getUser</code></p>
+<p>Permite obtener información del usuario logueado.
+{% endtab %}
+{% endtabs %}</p>
+<h4 id="getentityid">getEntityId</h4>
+<p>{% tabs %}
+{% tab title="JavaScript" %}</p>
+<pre><code class="language-javascript">// Método encargado de retornar el id de la entidad del formulario
+var entityId = getEntityId();
+console.log(entityId);
+</code></pre>
+<p>{% endtab %}
+{% endtabs %}</p>
+<h4 id="getappviewid">getAppViewId</h4>
+<p>{% tabs %}
+{% tab title="JavaScript" %}</p>
+<pre><code class="language-javascript">// Método encargado de retornar el id de la vista del formulario
+var appViewId = getAppViewId();
+console.log(appViewId);
+</code></pre>
+<p>{% endtab %}
+{% endtabs %}</p>
+<h4 id="getrowid">getRowId</h4>
+<p>{% tabs %}
+{% tab title="JavaScript" %}</p>
+<pre><code class="language-javascript">// Método encargado de retornar el id del formulario
+var rowId = getRowId();
+console.log(rowId);
+
+</code></pre>
+<p>{% endtab %}
+{% endtabs %}</p>
+<h4 id="getnewid">getNewId</h4>
+<p>{% tabs %}
+{% tab title="JavaScript" %}</p>
+<pre><code class="language-javascript">// Método encargado de generar un nuevo GUID
+var newId = getNewId();
+console.log(newId);
+</code></pre>
+<p>{% endtab %}
+{% endtabs %}</p>
+<h4 id="getcurrentitem">getCurrentItem</h4>
+<p>{% tabs %}
+{% tab title="JavaScript" %}</p>
+<pre><code class="language-javascript">var result = getCurrentItem();
+console.log(JSON.stringify(result));
+</code></pre>
+<p>{% endtab %}</p>
+<p>{% tab title="JSON result" %}</p>
+<pre><code class="language-javascript">{
+    &quot;dataItem&quot;: {
+        &quot;Identification&quot;: &quot;123456&quot;,
+        &quot;FullName&quot;: &quot;admin@lappizAdmin.com&quot;,
+        &quot;FechaNacimiento&quot;: &quot;2020-07-23T17:00:00.000Z&quot;,
+        &quot;FechaRegistro&quot;: &quot;2020-06-12T14:27:17.000Z&quot;,
+        &quot;Phone&quot;: &quot;&quot;,
+        &quot;Address&quot;: &quot;&quot;,
+        &quot;Email&quot;: &quot;admin@lappizAdmin.com&quot;,
+        &quot;Contrasena&quot;: &quot;Qwer.1234&quot;,
+        &quot;Activo&quot;: true,
+        &quot;Id&quot;: &quot;F9F3A1DE-DFC3-460F-B2C5-6D3C40668A4A&quot;
+    },
+    &quot;parent&quot;:{
+
+    }
+}
+</code></pre>
+<p>{% endtab %}</p>
+<p>{% tab title="Descripción" %}
+<code>getCurrentItem</code></p>
+<p>Permite acceder a la colección de atributos del registro que se desea editar. Los parámetros de retorno no:</p>
+<p><strong><code>dataItem:</code></strong><code>Objeto que contiene los atributos con los datos del item que se está editando.</code></p>
+<p><strong><code>parent:</code></strong><code>Retornar la colección de objetos del padre dado el caso que se esté ejecutando el método desde un detalle.</code>
+{% endtab %}
+{% endtabs %}</p>
+<h4 id="getcampobyid">getCampoById</h4>
+<p>{% tabs %}
+{% tab title="JavaScript" %}</p>
+<pre><code class="language-javascript">// Método encargado de retornar el objeto de configuración del campo solicitado
+var campoId = '000000-0000-0000-0000-00000000';
+var configCampo = getCampoById(campoId);
+console.log(configcampo);
+</code></pre>
+<p>{% endtab %}
+{% endtabs %}</p>
+<h4 id="setfieldvalue">setFieldValue</h4>
+<p>{% tabs %}
+{% tab title="JavaScript" %}</p>
+<pre><code class="language-javascript">var number =  10;
+var fieldId = '6F9619FF-8B86-D011-B42D-00C04FC964FF';
+setFieldValue(fieldId, number);
+</code></pre>
+<p>{% endtab %}</p>
+<p>{% tab title="Descripción" %}
+<code>setFieldValue</code></p>
+<p>Permite asignar un valor a un campo. Recibe como parámetros:</p>
+<p><strong><code>fieldId:</code></strong><code>`` ``campo al cual se le asignará un valor.</code></p>
+<p><strong><code>value:</code></strong><code>`` ``valor a asignar.</code></p>
+<p><strong><code>isToDetails:</code></strong><code>`` ``true si el campo esta en una vista tipo detalles, false sino.</code></p>
+<p><strong><code>toDetails:</code></strong><code>Un objeto, el cual lleva la parametrización en caso que el control a deshabilitar no esté en la vista principal, el objeto toDetails tiene las siguientes propiedades:</code></p>
+<p><code>1.</code><strong><code>CampoParentId:</code></strong><code>`` ``El campo que agrupa la configuración de la vista detalles.</code></p>
+<p><code>2.`` ``</code><strong><code>EventTypeName:</code></strong><code>`` ``El tipo de evento a ejecutar, si se deja vacio pone por defecto FormLoaded.</code></p>
+<p><code>3.`` ``</code><strong><code>EventType:</code></strong><code>`` ``Posibles valores: Form, Control, si se deja vacio pone por defecto Form.</code>
+{% endtab %}
+{% endtabs %}</p>
+<h4 id="getfieldvalue">getFieldValue</h4>
+<p>{% tabs %}
+{% tab title="JavaScript" %}</p>
+<pre><code class="language-javascript">var fieldId = '6F9619FF-8B86-D011-B42D-00C04FC964FF';
+var result = getFieldValue(fieldId);
+console.log(result);
+</code></pre>
+<p>{% endtab %}</p>
+<p>{% tab title="Descripción" %}
+<code>getFieldValue</code></p>
+<p>Permite obtener el valor de un campo. Recibe como parámetros:</p>
+<p><strong><code>fieldId:</code></strong><code>Id del campo que se desea obtener su valor.</code>
+{% endtab %}
+{% endtabs %}</p>
+<h4 id="disablefield">disableField</h4>
+<p>{% tabs %}
+{% tab title="JavaScript" %}</p>
+<pre><code class="language-javascript">var fieldId = '6F9619FF-8B86-D011-B42D-00C04FC964FF';
+var parentId = 'O9DJN65-NH54-A7DJ-09DM-MNHHJ7D54NDH';
+//deshabilitar campo
+disableField(fieldId, true);
+//deshabilitar campos en detalle
+disableField(fieldId, true,
+{
+    campoParentId: parentId, 
+    EventTypeName: 'FormLoaded', 
+    EventType: 'Form'
+});
+//habilitar campo
+disableField(fieldId, false);
+</code></pre>
+<p>{% endtab %}</p>
+<p>{% tab title="Descripción" %}
+<code>disableField</code></p>
+<p>Permite deshabilitar un campo para no permitir su edición.</p>
+<p><strong><code>fieldId:</code></strong> <code>Campo al cual se desea desabilitar o habilitar.</code></p>
+<p><strong><code>value:</code></strong> <code>True si se desea deshabitar, false sino.</code></p>
+<p><strong><code>toDetails:</code></strong> <code>Un objeto, el cual lleva la parametrización en caso que el control a deshabilitar no esté en la vista principal, el objeto toDetails tiene las siguientes propiedades:</code></p>
+<p><code>1.</code> <strong><code>campoParentId:</code></strong> <code>El campo que agrupa la configuración de la vista detalles.</code></p>
+<p><code>2.</code> <strong><code>EventTypeName:</code></strong> <code>El tipo de evento a ejecutar, si se deja vacío pone por defecto FormLoaded.</code></p>
+<p><code>3.</code> <strong><code>EventType:</code></strong> <code>Posibles valores: Form, Control, si se deja vacío pone por defecto Form.</code>
+{% endtab %}
+{% endtabs %}</p>
+<h4 id="requirefield">requireField</h4>
+<p>{% tabs %}
+{% tab title="JavaScript" %}</p>
+<pre><code class="language-javascript">// Método encargado de dar obligatoriedad a un campo específico
+// True para volver obligatorio - False para quitar obligatorio
+var campoId = '000000-0000-0000-0000-00000000'
+requireField(campoId, true|false);
+</code></pre>
+<p>{% endtab %}</p>
+<p>{% tab title="Descripción" %}
+requireField</p>
+<p>Permite indicarle al sistema que debe volver obligatorio un campo según alguna regla de negocio. Los parámetros que recibe son:</p>
+<p><strong><code>campoId:</code></strong><code>`` ``Id del campo que se desea volver obligatorio.</code></p>
+<p><strong><code>status:</code></strong><code>`` ``True o false según el caso de obligatoriedad.</code>
+{% endtab %}
+{% endtabs %}</p>
+<h4 id="visibilityfield">visibilityField</h4>
+<p>{% tabs %}
+{% tab title="JavaScript" %}</p>
+<pre><code class="language-javascript">// Método encargado de dar visibilidad a un campo específico
+// True para mostrar - False para ocultar
+var campoId = '000000-0000-0000-0000-00000000'
+visibilityField(campoId, true|false);
+</code></pre>
+<p>{% endtab %}</p>
+<p>{% tab title="Descripción" %}
+visibilityField</p>
+<p>Permite indicarle al sistema que debe mostrar u ocultar un campo según alguna regla de negocio. Los parámetros que recibe son:</p>
+<p><strong><code>campoId:</code></strong><code>`` ``Id del campo que se desea ocultar.</code></p>
+<p><strong><code>status:</code></strong><code>`` ``True o false según el caso de mostrar u ocultar.</code>
+{% endtab %}
+{% endtabs %}</p>
+<h4 id="visibilitysection">visibilitySection</h4>
+<p>{% tabs %}
+{% tab title="JavaScript" %}</p>
+<pre><code class="language-javascript">// Método encargado de dar visibilidad a una sección específica
+// True para mostrar - False para ocultar
+var sectionId = '000000-0000-0000-0000-00000000'
+visibilitySection(sectionId, true|false);
+</code></pre>
+<p>{% endtab %}</p>
+<p>{% tab title="Descripción" %}
+visibilitySection</p>
+<p>Permite indicarle al sistema que debe mostrar u ocultar una sección según alguna regla de negocio. Los parámetros que recibe son:</p>
+<p><strong><code>sectionId:</code></strong><code>`` ``Id de la sección que se desea ocultar.</code></p>
+<p><strong><code>status:</code></strong><code>`` ``True o false según el caso de mostrar u ocultar.</code>
+{% endtab %}
+{% endtabs %}</p>
+<h4 id="visibilityloader">visibilityLoader</h4>
+<p>{% tabs %}
+{% tab title="JavaScript" %}</p>
+<pre><code class="language-javascript">// Método encargado de dar visibilidad al loader spinner del formulario
+// True para mostrar - False para ocultar
+visibilityLoader(true|false);
+</code></pre>
+<p>{% endtab %}
+{% endtabs %}</p>
+<h4 id="disableaction">disableAction</h4>
+<p>{% tabs %}
+{% tab title="JavaScript" %}</p>
+<pre><code class="language-javascript">let actionId = '1ba30857-d0be-4988-b935-5b8c34e80274';
+let value = true;
+disableAction(actionId, value);
+value = false;
+disableAction(actionId, value);
+</code></pre>
+<p>{% endtab %}</p>
+<p>{% tab title="Descripción" %}
+<code>disabledAction</code></p>
+<p>Permite deshabilitar una acción o en su caso contrario, activarla. Recibe como parámetros:</p>
+<p><strong><code>ActionId:</code></strong><code>Corresponde al Id de la acción que se desea deshabilitar.</code></p>
+<p><strong><code>Status:</code></strong><code>Se especifica true para habilitar y false para deshabilitar.</code>
+{% endtab %}
+{% endtabs %}</p>
+<h4 id="isdisablefield">isDisableField</h4>
+<p>{% tabs %}
+{% tab title="JavaScript" %}</p>
+<pre><code class="language-javascript">// Método encargado de obtener si un campo está habilitado o no
+var campoId = '000000-0000-0000-0000-00000000';
+var isDisabled = isDisableField(campoId);
+console.log(isDisabled);
+</code></pre>
+<p>{% endtab %}
+{% endtabs %}</p>
+<h4 id="golocation">goLocation</h4>
+<p>{% tabs %}
+{% tab title="JavaScript" %}</p>
+<pre><code class="language-javascript">//URL para direccionar a las vistas tipo lista
+var urlList = '#/grids?viewName=Nombre_Entidad&amp;workspaceId=7e77378b-d518-46bc-b08b-6bf96e378190&amp;entityId=79668f51-d03a-412e-9d37-7ba91488000d&amp;dato=Cliente&amp;appViewId=35059d95-adf1-4ad2-a591-9cb83d23307a';
+//URL para direccionar a las vistas tipo formulario creación
+var urlForm = '#/forms?viewName=Nombre_Entidad&amp;entityId=79668f51-d03a-412e-9d37-7ba91488000d&amp;entityName=Nombre_Entidad';
+//URL para direccionar a las vistas tipo formulario en modo edición
+var urlFormEdited = '#/forms?rowId=423DBD02-E42E-4CCB-9505-00E1307E3B9A&amp;viewName=Nombre_Entidad&amp;entityId=79668f51-d03a-412e-9d37-7ba91488000d';
+//URL para direccionar a las vitas tipo formulario en modo lectura de datos
+var urlFormRead = '#/viewItem?rowId=EE40533F-922E-4654-9156-01159F663AC8&amp;viewName=Dev_Lappiz_Users&amp;entityId=8b7085ba-e615-46e2-a774-2a34f6f509b0&amp;appViewId=2d3e9425-2aad-4fc4-a8ec-eaa6d59566b9';
+
+//Se envia como parámetro la URL a la que se desea redireccionar
+
+goLocation(urlForm);
+</code></pre>
+<p>{% endtab %}</p>
+<p>{% tab title="Descripción" %}
+goLocation</p>
+<p>Permite indicarle al sistema que debe dirigirse a otra vista, ya sea tipo lista o formulario. Este método permite transportar parámetros por medio de la URL adicionales a los parámetros fijos, los parámetros fijos son:</p>
+<p><strong><code>viewName:</code></strong><code>`` ``Nombre de la entidad donde se encuentra la vista.</code></p>
+<p><strong><code>entityId:</code></strong><code>`` ``Id de la entidad donde se encuentra la vista a la que se desea navegar.</code></p>
+<p><strong><code>appViewId:</code></strong><code>`` ``Id de la vista donde se desea ingresar.</code></p>
+<p><strong><code>rowId:</code></strong><code>`` ``Id del registro que se desea abrir en modo edición.</code>
+{% endtab %}
+{% endtabs %}</p>
+<h4 id="sendemail">sendEmail</h4>
+<p>{% tabs %}
+{% tab title="JavaScript" %}</p>
+<pre><code class="language-javascript">let email = 'xyz@lappiz.io,abc@lappiz.io';
+let subject = 'My life is a bug';
+let text = '';
+let HTML = `&lt;h1&gt;Design great ideas with HTML to personalize the different 
+emails you will send to your team.
+Worry about your business, leave the code to Lapiz&lt;/h1&gt;`;
+let attachments = [
+    {
+        filename: 'test.txt',
+        content: 'Hola mundo Lappiz desde un archivo!'
+    }
+];
+let cc = [&quot;sebastian.mejia@lappiz.io&quot;];
+let bcc = [&quot;simon.sanchez@lappiz.io&quot;];
+let smtpsender = 'lappiz';
+
+sendEmail(smtpsender, email, subject, text, HTML, attachments, cc, bcc).then(function (response) {
+    toastr.info('Se ha enviado el correo');
+}, function (error) {
+    toastr.warning('Ha ocurrido un error al enviar el correo');
+});
+</code></pre>
+<p>{% endtab %}</p>
+<p>{% tab title="Descripción" %}
+sendEmail</p>
+<p>Permite enviar correos electrónicos a múltiples destinos desde cualquier <a href="https://docs-lappiz.gitbook.io/lappiz/implementacion/designer/entidades/eventos-1/ejecucion-de-eventos">evento</a>. Recibe como parámetros:</p>
+<p><strong><code>smtpsender:</code></strong><code>Se debe enviar la palabra reservada "lappiz" o "aws" dependiendo del proveedor de envio de correo.</code></p>
+<p><strong><code>to:</code></strong><code>String con los correos a los que se les desea enviar el email separados por comas.</code></p>
+<p><strong><code>subject:</code></strong><code>`` ``Es el asunto del correo.</code></p>
+<p><strong><code>text:</code></strong><code>`` ``Es el cuerpo del correo.</code></p>
+<p><strong><code>html:</code></strong><code>`` ``Es como desea que se visualice el cuerpo del correo.</code></p>
+<p><strong><code>attachments:</code></strong><code>`` ``Arreglo de datos adjuntos.</code></p>
+<p><strong><code>cc:</code></strong><code>`` ``Arreglo de correos a enviar con copia pública.</code></p>
+<p><strong><code>bcc:</code></strong><code>`` ``Arreglo de correos a enviar con copia oculta.</code></p>
+<p><code>Para más información de los attachments, visitar la documentación de la librería nodemailer:</code> <a href="https://nodemailer.com/message/attachments/"><code>https://nodemailer.com/message/attachments/</code></a>
+{% endtab %}
+{% endtabs %}</p>
+<h4 id="execquery">execQuery</h4>
+<p>{% tabs %}
+{% tab title="JavaScript" %}</p>
+<pre><code class="language-javascript">var StringQuery = `select Nombre from LappizApp_Lappiz_Personas`;
+execQuery(StringQuery).then(function(response){
+    var dataResult = response[0];
+    //imprimir resultado de la consulta
+    console.log(dataResult);
+},function(error){
+    console.log(error);
+});
+</code></pre>
+<p>{% endtab %}</p>
+<p>{% tab title="Descripción" %}
+<code>execQuery</code></p>
+<p>Permite hacer una petición para ejecutar queries a la base de datos por medio del API transaccional. Recibe como parámetro:</p>
+<p><strong><code>StringQuery:</code></strong><code>Variable con la sentencia SQl a ejecutar.</code>
+{% endtab %}
+{% endtabs %}</p>
+<h4 id="execsp">execSP</h4>
+<p>{% tabs %}
+{% tab title="JavaScript" %}</p>
+<pre><code class="language-javascript">var SpName = 'GetClientById';
+var clientId = '0E984725-C51C-4BF4-9960-E1C80E27ABA0';
+var status = 'Activo';
+var paramsArray = [1, 2, &quot;'&quot;+clientId+&quot;'&quot;, &quot;'&quot;+status+&quot;'&quot;];
+
+execSP(SpName, paramsArray).then(function(response){
+    var dataResult = response[0];
+    //imprimir resultado del SP
+    console.log(dataResult);
+},function(error){
+    console.log(error);
+});
+</code></pre>
+<p>{% endtab %}</p>
+<p>{% tab title="Descripción" %}
+<code>execSP</code></p>
+<p>Permite hacer una petición para ejecutar procedimientos almacenados de la base de datos por medio del API transaccional. Recibe como parámetros:</p>
+<p><strong><code>SPName:</code></strong><code>Nombre del procedimiento almacenado a ejecutar.</code></p>
+<p><strong><code>ParamsArray:</code></strong><code>Arreglo con la colección de parámetros que reciba el procedimiento almacenado creado por el desarrollador.</code>
+{% endtab %}
+{% endtabs %}</p>
+<h4 id="opencustommodal">openCustomModal</h4>
+<p>{% tabs %}
+{% tab title="JavaScript" %}</p>
+<pre><code class="language-javascript">// Modal con HTML personalizado (config.htmlTemplate: true)
+var header = ``, body = ``, footer = ``
+
+header = `&lt;h4 class=&quot;modal-title&quot;&gt;Título modal Lappiz&lt;/h4&gt;`
+body = `&lt;p&gt;
+  &lt;span&gt;
+    Lorem ipsum dolor sit, amet consectetur adipisicing elit.
+  &lt;/span&gt;
+&lt;/p&gt;`
+footer = `&lt;h4&gt;Modal footer&lt;/h4&gt;`
+
+var config = {
+  htmlTemplate: true,
+  headerTemplate: header,
+  bodyTemplate: body,
+  footerTemplate: footer,
+  showBtnsFooter: true|false,
+  size: 'sm'|'lg'|'xl',
+  scrollable: true|false,
+  centered: true|false,
+  keyboard: true|false,
+  position: 'left'|'right'
+}
+
+const done = () =&gt; {
+  console.log('Done callback')
+}
+
+const cancel = () =&gt; {
+  console.log('Cancel callback')
+}
+
+openCustomModal(config, done, cancel)
+</code></pre>
+<p>{% endtab %}</p>
+<p>{% tab title="Modal con formulario" %}</p>
+<pre><code class="language-javascript">// Modal que embebe un formulario dinámico
+// (se usa cuando NO se envía config.htmlTemplate ni config.pageConfig)
+var config = {
+  viewName: 'Nombre_Entidad',
+  entityId: '79668f51-d03a-412e-9d37-7ba91488000d',
+  dataItem: { Id: '423DBD02-E42E-4CCB-9505-00E1307E3B9A' },
+  parent: { Id: '00000000-0000-0000-0000-000000000000', fKCode: 'CodigoDelPadre' },
+  parentRules: {},
+  size: 'lg',
+  position: 'right',
+  scrollable: true
+}
+
+openCustomModal(config, done, cancel)
+</code></pre>
+<p>{% endtab %}</p>
+<p>{% tab title="Modal con página" %}</p>
+<pre><code class="language-javascript">// Modal que embebe una Lappiz Page (config.pageConfig tiene prioridad
+// sobre config.htmlTemplate y sobre el formulario)
+var config = {
+  pageConfig: {
+    slug: 'mi-pagina',
+    appName: 'MiApp'
+  },
+  dataItem: { Id: '423DBD02-E42E-4CCB-9505-00E1307E3B9A', Nombre: 'Contexto' },
+  headerTemplate: `&lt;h4 class=&quot;modal-title&quot;&gt;Título modal Lappiz&lt;/h4&gt;`,
+  hideHeader: false,
+  scrollable: true,
+  size: 'lg',
+  position: 'right'
+}
+
+openCustomModal(config, done, cancel)
+</code></pre>
+<p>{% endtab %}</p>
+<p>{% tab title="Descripción" %}
+<code>openCustomModal</code></p>
+<p>Método encargado de abrir una modal. Recibe como parámetros:</p>
+<p><strong><code>config:</code></strong><code>Objeto que tiene la configuracion de lo que va a mostrar la modal</code></p>
+<p><strong><code>done:</code></strong><code>`` ``Función que se ejecutará cuando den click en aceptar o cuando la modal se cierre con resultado (también desde closeModal(data)).</code></p>
+<p><strong><code>cancel:</code></strong><code>`` ``Función que se ejecutará cuando den click en cancelar, en el botón ×, o al pulsar Esc.</code></p>
+<p>El tipo de modal que se abre lo define el contenido de <code>config</code>:</p>
+<ol>
+<li>Si existe <strong><code>pageConfig</code></strong> → se abre una Lappiz Page embebida en la modal.</li>
+<li>Si existe <strong><code>htmlTemplate</code></strong> → se abre la modal con los templates HTML personalizados.</li>
+<li>Si no existe ninguno de los dos → se abre la modal con el formulario dinámico de la entidad.</li>
+</ol>
+<p><strong>Configuración general (aplica a los tres tipos de modal):</strong></p>
+<p><strong><code>size:</code></strong><code>Tamaño de la modal. Valores: 'sm', 'lg' o 'xl'. Por defecto 'lg'.</code></p>
+<p><strong><code>scrollable:</code></strong><code>true si el body de la modal debe tener scroll propio (agrega la clase modal-body-scrollable). Por defecto false.</code></p>
+<p><strong><code>centered:</code></strong><code>true si la modal debe abrirse centrada verticalmente. Por defecto false.</code></p>
+<p><strong><code>keyboard:</code></strong><code>true para permitir cerrar la modal con la tecla Esc. Por defecto true.</code></p>
+<p><strong><code>position:</code></strong><code>'right' abre la modal como panel lateral derecho, 'left' como panel lateral izquierdo. Si no se envía, la modal se abre en posición estándar (centrada).</code></p>
+<p><strong><code>dataItem:</code></strong><code>Objeto con el registro actual. Si no se envía se inicializa vacío.</code></p>
+<p><strong><code>parent:</code></strong><code>Objeto con la información del padre (Id y fKCode). Si no se envía se inicializa vacío.</code></p>
+<p><code>Nota: el backdrop siempre es 'static', por lo tanto hacer clic fuera de la modal no la cierra.</code></p>
+<p><strong>Configuración para modal con HTML (<code>htmlTemplate</code>):</strong></p>
+<p><strong><code>htmlTemplate:</code></strong><code>true para renderizar los templates HTML en la modal.</code></p>
+<p><strong><code>headerTemplate:</code></strong><code>HTML del encabezado de la modal. Se le agrega el botón × que cancela y cierra la modal.</code></p>
+<p><strong><code>bodyTemplate:</code></strong><code>HTML con el contenido de la modal. Si scrollable es true se agrega la clase modal-body-scrollable al body.</code></p>
+<p><strong><code>footerTemplate:</code></strong><code>HTML del pie de la modal. Esta propiedad debe enviarse para que el footer se renderice.</code></p>
+<p><strong><code>showBtnsFooter:</code></strong><code>true para agregar los botones Aceptar y Cancelar dentro del footer. Solo aplica si también se envía footerTemplate.</code></p>
+<p><strong>Configuración para modal con formulario (sin <code>htmlTemplate</code>):</strong></p>
+<p><strong><code>viewName:</code></strong><code>Nombre de la entidad cuyo formulario se embebe en la modal.</code></p>
+<p><strong><code>entityId:</code></strong><code>Id de la entidad del formulario.</code></p>
+<p><strong><code>dataItem.Id:</code></strong><code>Id del registro que se desea editar. Se usa como rowId del formulario.</code></p>
+<p><strong><code>parent.Id:</code></strong><code>Id del padre, se usa como entityParentId.</code></p>
+<p><strong><code>parent.fKCode:</code></strong><code>Código del padre que se pasa al formulario.</code></p>
+<p><strong><code>parentRules:</code></strong><code>Reglas del padre que se aplican sobre el formulario embebido.</code></p>
+<p><strong>Configuración para modal con página (<code>pageConfig</code>):</strong></p>
+<p><strong><code>pageConfig.slug:</code></strong><code>Slug de la Lappiz Page a embeber. Obligatorio.</code></p>
+<p><strong><code>pageConfig.appName:</code></strong><code>Nombre de la aplicación de la Lappiz Page. Obligatorio. Si falta slug o appName la modal no se abre y se registra el error en consola.</code></p>
+<p><strong><code>dataItem:</code></strong><code>Contexto que recibe la page. Llega a PageComponent como dataItem y al JavaScript de la page como el parámetro e del evento PageLoaded.</code></p>
+<p><strong><code>headerTemplate:</code></strong><code>HTML del encabezado de la modal. Opcional, por defecto no se muestra.</code></p>
+<p><strong><code>hideHeader:</code></strong><code>true para ocultar el encabezado y el botón de cierre. Por defecto false, es decir, el encabezado se muestra.</code></p>
+<p><strong><code>scrollable:</code></strong><code>true para que el body de la page tenga scroll propio. Por defecto false.</code>
+{% endtab %}
+{% endtabs %}</p>
+<h4 id="closemodal">closeModal</h4>
+<p>{% tabs %}
+{% tab title="JavaScript" %}</p>
+<pre><code class="language-javascript">closeModal();
+</code></pre>
+<p>{% endtab %}</p>
+<p>{% tab title="Descripción" %}
+<code>closeModal</code></p>
+<p>Permite cerrar la modal del detalle en el que nos encontramos.
+{% endtab %}
+{% endtabs %}</p>
+<h4 id="sendsms">sendSMS</h4>
+<p>{% tabs %}
+{% tab title="JavaScript" %}</p>
+<pre class="language-javascript"><code class="lang-javascript"><strong>// Método encargado de realizar envío de mensajes via SMS
+</strong><strong>var phoneDestination = '3175758621'
+</strong><strong>var message = 'Hello world Lappiz!'
+</strong><strong>sendSMS(phoneDestination, message).then(response => {
+</strong><strong>    const {
+</strong><strong>        body: status
+</strong><strong>    } = response
+</strong><strong>    console.log(status)
+</strong><strong>}).catch(error => console.error(error))
+</strong></code></pre>
+<p>{% endtab %}</p>
+<p>{% tab title="Descripción" %}
+sendSMS</p>
+<p>Método encargado de realizar envío de mensajes via SMS. Los parámetros que recibe son:</p>
+<p><strong><code>destination:</code></strong><code>`` ``Número de teléfono a enviar el mensaje. Se debe enviar con el indicativo del país. Ejemplo: '573175758621'.</code></p>
+<p><strong><code>message:</code></strong><code>`` ``Mensaje a enviar.</code>
+{% endtab %}
+{% endtabs %}</p>
+<h4 id="sendpush">sendPush</h4>
+<p>{% tabs %}
+{% tab title="JavaScript" %}</p>
+<pre><code class="language-javascript">// Método encargado de realizar envío de mensajes via push
+var userId = '000000-0000-0000-0000-00000000'
+var dataMessage = {
+    notification: {
+        title: 'Lappiz Notification',
+        body: 'Hola mundo Lappiz'
+    }
+}
+
+sendPush(userId, dataMessage).then(response =&gt; {
+    // ...
+}).catch(error =&gt; console.error(error))
+</code></pre>
+<p>{% endtab %}</p>
+<p>{% tab title="Descripción" %}
+sendPush</p>
+<p>Método encargado de realizar envío de mensajes via push. Los parámetros que recibe son:</p>
+<p><strong><code>userId:</code></strong><code>`` ``Id del usuario al que se le enviará la notificación.</code></p>
+<p><strong><code>dataMessage:</code></strong><code>`` ``Es el objeto de configuración para el envío del mensaje. Para mayor documentación, revisar la documentación de la librería:</code> <a href="https://developer.mozilla.org/en-US/docs/Web/API/Notification/Notification"><code>https://developer.mozilla.org/en-US/docs/Web/API/Notification/Notification</code></a>
+{% endtab %}
+{% endtabs %}</p>
+<h4 id="isreadyform">isReadyForm</h4>
+<p>{% tabs %}
+{% tab title="JavaScript" %}</p>
+<pre><code class="language-javascript">//Metodo encargado de ocultar o mostrar todo el formulario.
+// True para mostrar - False para ocultar
+
+isReadyForm(true);
+</code></pre>
+<p>{% endtab %}</p>
+<p>{% tab title="Descripción" %}
+isReadyForm</p>
+<p>Permite indicarle al sistema cuando esta listo el formulario para trabajar en el:</p>
+<p><strong>status:</strong> <code>True o false según el caso de mostrar u ocultar.</code>
+{% endtab %}
+{% endtabs %}</p>
+<h4 id="execlf">execLF</h4>
+<p>{% tabs %}
+{% tab title="JavaScript" %}</p>
+<pre><code class="language-javascript">// Metodo encargado para ejecutar una lappoz function
+let nameFunction = 'myLappizFunction';
+let lappizFunctionId = '5c3740d2-a208-4257-8879-60a3b8b86501';
+let method = &quot;GET&quot;//POST
+
+let body = {myFirstParam: 1, mySecondParam: 'parametro para el funcionamiento de la LP'}
+let config = {nameFunction, lappizFunctionId, body, method}
+execLF(config).then(success =&gt; {
+    console.log(success)    
+}).catch(error =&gt; {
+    console.log(error)
+})
+</code></pre>
+<p>{% endtab %}</p>
+<p>{% tab title="Second Tab" %}
+execLF</p>
+<p>Ejecuta una lappiz function</p>
+<p><strong>nameFunction</strong> <strong>:</strong> <code>Nombre de la funcion, tipo de dato string.</code></p>
+<p><strong>lappizFunctionId</strong> <strong>:</strong> <code>Id de la lappiz function el cual se entrega en la url de la configuracion de esta misma, tipo de dato string.</code></p>
+<p><strong>body:</strong> <code>Cuerpo que requiere la lappiz function para su correcto funcionamiento, tipo de datos Object.</code></p>
+<p><strong>method:</strong> <code>Método HTTP por el que viaja la petición. Disponible GET o POST</code>
+{% endtab %}
+{% endtabs %}</p>
+<h4 id="cancelar-transacciones-en-eventos">Cancelar transacciones en eventos.</h4>
+<p>Los eventos que soportan cancelar transacciones con la propiedad <code>e.cancel</code>son <a href="https://docs-lappiz.gitbook.io/lappiz/implementacion/designer/entidades/eventos-1/ejecucion-de-eventos#creando-elemento-itemcreating">ItemCreating</a>, <a href="https://docs-lappiz.gitbook.io/lappiz/implementacion/designer/entidades/eventos-1/ejecucion-de-eventos#editando-elemento-itemediting">ItemEditing</a>, <a href="https://docs-lappiz.gitbook.io/lappiz/implementacion/designer/entidades/eventos-1/ejecucion-de-eventos#guardando-elemento-itemsaving">ItemSaving</a>.</p>
+<p><code>e.cancel = true;</code></p>
+<p>{% hint style="warning" %}
+Si se están usando operaciones asíncronas y se utiliza la instrucción dentro de la respuesta no va a funcionar, para poder cancelar dicha operación debe ser sincronía.
+{% endhint %}</p>
+
+
+
+
+
+
+
+  
+  
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../../../../..", "features": ["navigation.tabs", "navigation.sections", "search.suggest", "search.highlight", "content.code.copy"], "search": "../../../../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copiado al portapapeles", "clipboard.copy": "Copiar al portapapeles", "search.result.more.one": "1 m\u00e1s en esta p\u00e1gina", "search.result.more.other": "# m\u00e1s en esta p\u00e1gina", "search.result.none": "No se encontraron documentos", "search.result.one": "1 documento encontrado", "search.result.other": "# documentos encontrados", "search.result.placeholder": "Teclee para comenzar b\u00fasqueda", "search.result.term.missing": "Falta", "select.version": "Seleccionar versi\u00f3n"}, "version": null}</script>
+    
+    
+      <script src="../../../../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+    
+  </body>
+</html>
